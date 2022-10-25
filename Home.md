@@ -40,24 +40,24 @@
 
  1. Website Name
 
-![Feature1-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20000407.png)
+![Feature1-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20000407.png)
 
  2. Website Logo
 
-![Feature2-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20000925.png)
+![Feature2-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20000925.png)
 
  3. Navigation Bar
 
-![Feature5-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20221632.png)
+![Feature5-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
 
  4. Search-Bar
 
-![Feature3-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20003146.png)
+![Feature3-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
 
 5. Login Form
 ![Feature6-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20223147.png)
 
  6.Descriptions
 
-![Feature4-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20220517.png)
+![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20220517.png)

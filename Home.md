@@ -36,7 +36,7 @@
     10.Social Media Icons
 
 ***
-### 3.Use Case Diagrams
+### 3.Use Case Diagrams And Their Use Case Documentation 
 
  1. Website Name
 
@@ -53,10 +53,14 @@
 
  4. Search-Bar
 
-![Feature3-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
+![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
+
+![Feature4-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20224047.png)
 
 5. Login Form
-![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)
+
+![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
  6.Descriptions
 

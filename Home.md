@@ -26,9 +26,9 @@
  1. Website Name
  2. Website Logo
  3. Navigation Bar
- 4. Search Bar
- 5. Login Form
- 6. Description 
+ 4. Description
+ 5. Search Bar
+ 6. Login Form
  7. Checkout Method
  8. Offers
  9. Customer Reviews
@@ -42,26 +42,37 @@
 
 ![Feature1-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20000407.png)
 
+***
+
  2. Website Logo
 
 ![Feature2-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20000925.png)
+
+***
 
  3. Navigation Bar
 
 ![Feature5-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
+***
 
- 4. Search-Bar
+4.Descriptions
+
+![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20220517.png)
+
+***
+
+ 5. Search-Bar
 
 ![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
 
 ![Feature4-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20224047.png)
 
+***
+
 5. Login Form
-![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
-![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
+![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)
 
- 6.Descriptions
-
-![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20220517.png)
+***

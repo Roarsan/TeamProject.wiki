@@ -56,7 +56,7 @@
 ![Feature3-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
 
 5. Login Form
-![Feature6-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20223147.png)
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
  6.Descriptions
 

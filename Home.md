@@ -41,9 +41,9 @@
 
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20154731.png)
 
-### 3.Use Case Diagrams And Their Use Case Documentation
+### 4.Use Case Diagrams with Their Use Case Documentation
 
-1. Search-Bar UseCase & It's Use Case Documentation
+Search-Bar UseCase & It's Use Case Documentation
 
 ![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
 
@@ -51,7 +51,8 @@
 
 ***
 
-4. Login Form Use Case & It's Use Case Documentation
+Login Form Use Case & It's Use Case Documentation
+
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
 ![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)
@@ -59,13 +60,25 @@
 ***
 
 ### 4.ERD Diagrams 
+
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20121452.png)
 
 ***
 ### 5. Class Diagrams
+
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20121417.png)
 
 ***
-### Extra Designs    
-1.WireFrame
+### 6.Extra Designs 
+   
+WireFrame
+
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20145951.png)
+
+***
+Activity Diagram
+
+![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20161413.png)
+
+
+***

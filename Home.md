@@ -62,7 +62,7 @@
 
 ***
 
- 5. Search-Bar
+ 5. Search-Bar & It's Use Case Documentation
 
 ![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
 
@@ -70,7 +70,7 @@
 
 ***
 
-5. Login Form
+5. Login Form & It's Use Case Documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 
 ![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)

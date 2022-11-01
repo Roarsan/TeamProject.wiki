@@ -76,5 +76,12 @@
 ![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)
 
 ***
-![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-27%20092614.png)
-![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-27%20092717.png
+
+### 4.ERD Diagrams 
+![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20121452.png)
+
+***
+### 5. Class Diagrams
+![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20121417.png)
+
+***

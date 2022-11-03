@@ -28,7 +28,7 @@
  3. Leave reviews
  4. Display Shoes
  5. Use Input Forms
- 6. Use User Authentications
+ 6. Use User Authentications using login form
  7. Checkout Method
  8. Post Pictures
  9. Allows to search shoes

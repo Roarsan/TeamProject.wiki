@@ -33,7 +33,7 @@
  8. Post Pictures
  9. Allows to search shoes
       
-    10.Save Cutomer detials in database
+    10.Save Cutomer details in database
 
 ***
 

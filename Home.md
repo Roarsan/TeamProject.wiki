@@ -23,17 +23,17 @@
 
 
 ### 2.Feature List
- 1. Website Name
- 2. Website Logo
- 3. Navigation Bar
- 4. Description
- 5. Search Bar
- 6. Login Form
+ 1. Post Evaluation
+ 2. Buy Shoes
+ 3. Leave reviews
+ 4. Display Shoes
+ 5. Use Input Forms
+ 6. Use User Authentications
  7. Checkout Method
- 8. Offers
- 9. Customer Reviews
+ 8. Post Pictures
+ 9. Allows to search shoes
       
-    10.Social Media Icons
+    10.Save Cutomer detials in database
 
 ***
 

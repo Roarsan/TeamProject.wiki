@@ -23,14 +23,20 @@
 
 
 ### 2.Feature List
- 1. Post Evaluation
- 2. Buy Shoes
- 3. Leave reviews
- 4. Display Shoes
- 5. Use Input Forms
- 6. Use User Authentications using login form
+ 1.  A customer can view available Shoes and the list can be filterd br size, sorted by price adn searched by name.
+ 1. A customer can  view the full details of a selected pair of shoes. 
+1.A customer can add a selectred pair of shoes to the shopping basket or cart.
+1.A customer can checkout for their basket and pay for the shoes.
+1. A customer can add and edit details of delivery address they want to buy.
+1.A customer can add and edit details of  their credit card information.
+ 3. A customer can Leave reviews shoes they bought.
+1. A customer and staff can register an account for themselves and login.
+1. A member of staff can add and edit a detail of a pair of shoes.
+1. A member of staff can set a particular shoes to be in stock or out ostock.
+1. a member of staff can upload  images of a particular pair of shoes to the website.
+
+ 
  7. Checkout Method
- 8. Post Pictures
  9. Allows to search shoes
       
     10.Save Cutomer details in database

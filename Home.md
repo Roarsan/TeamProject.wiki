@@ -23,10 +23,6 @@
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-04%20at%2011.40.30.png)
 
 ***
-
-
-
-
 ### 2.Feature List
  1.  A customer can view available Shoes and the list can be filterd br size, sorted by price adn searched by name.
  2. A customer can  view the full details of a selected pair of shoes. 
@@ -48,7 +44,7 @@
 
 ### 3.Use Case Diagrams
 
-![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20154731.png)
+![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-04%20121330.png)
 
 ### 4.Use Case Diagrams with Their Use Case Documentation
 

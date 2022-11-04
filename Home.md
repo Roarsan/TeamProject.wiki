@@ -48,7 +48,7 @@
 
 ### 4.Use Case Diagrams with Their Use Case Documentation
 
-Search-Bar UseCase & It's Use Case Documentation
+Customer using Search-Bar UseCase & It's Use Case Documentation
 
 ![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
 
@@ -56,7 +56,7 @@ Search-Bar UseCase & It's Use Case Documentation
 
 ***
 
-Login Form Use Case & It's Use Case Documentation
+Customer Login Use Case & It's Use Case Documentation
 
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
 

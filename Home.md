@@ -79,12 +79,12 @@ Customer editing shoe details usecase documentation
 
 ### 4.ERD Diagrams 
 
-![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20121452.png)
+![](https://github.com/Roarsan/TeamProject/blob/main/Final%20ERD.png)
 
 ***
 ### 5. Class Diagrams
 
-![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-01%20121417.png)
+![](https://github.com/Roarsan/TeamProject/blob/main/Final%20Class%20Diagram.png)
 
 ***
 

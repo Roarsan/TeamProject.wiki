@@ -60,18 +60,19 @@ Customer using search bar Use Case Documentation
 ![Feature4-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20224047.png)
 
 ***
+Customer editing shoe details usecase documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/editing%20shoe%20details.png)
 
 ***
-
+Customer leaving reviews usecase documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Leaving%20Reviews.png)
 
 ***
-
+Staff setting stock usecase documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Setting%20Stock.png)
 
 ***
-
+Customer editing shoe details usecase documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Editing%20Customer%20details.png)
 
 ***

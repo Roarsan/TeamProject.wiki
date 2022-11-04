@@ -72,7 +72,7 @@ Staff setting stock usecase documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Setting%20Stock.png)
 
 ***
-Customer editing shoe details usecase documentation
+Staff editing shoe details usecase documentation
 ![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Editing%20Customer%20details.png)
 
 ***

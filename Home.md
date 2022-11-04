@@ -46,21 +46,33 @@
 
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-04%20121330.png)
 
-### 4.Use Case Diagrams with Their Use Case Documentation
+***
 
-Customer using Search-Bar UseCase & It's Use Case Documentation
 
-![Feature4-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20003146.png)
+### 4.Use Case Documentation
+
+Customer Login Use Case Documentation
+![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/login%20use%20case%20documentation.png)
+
+***
+Customer using search bar Use Case Documentation
 
 ![Feature4-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20224047.png)
 
 ***
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/editing%20shoe%20details.png)
 
-Customer Login Use Case & It's Use Case Documentation
+***
 
-![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-19%20223147.png)
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Leaving%20Reviews.png)
 
-![Feature6-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20225328.png)
+***
+
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Setting%20Stock.png)
+
+***
+
+![Feature6-Use Case](https://github.com/Roarsan/TeamProject/blob/main/Editing%20Customer%20details.png)
 
 ***
 

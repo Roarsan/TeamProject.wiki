@@ -35,7 +35,7 @@
 6. A customer can add and edit details of  their credit card information.
  7. A customer can Leave reviews shoes they bought.
 8. A customer and staff can register an account for themselves and login.
-9. A member of staff can add and edit a detail of a pair of shoes.
+9. A member of staff can add and edit a detail of a pair of shoes like:size,price and name.
 10. A member of staff can set a particular shoes to be in stock or out ostock.
 11. A member of staff can upload  images of a particular pair of shoes to the website.
 12. A member of staff can Save Cutomer details in database

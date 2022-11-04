@@ -44,6 +44,7 @@
 11. a member of staff can upload  images of a particular pair of shoes to the website.
 12. Checkout Method
 13. Allows to search shoes
+
 14.Save Cutomer details in database
 
 ***

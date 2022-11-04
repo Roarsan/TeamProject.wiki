@@ -57,7 +57,7 @@ Customer Login Use Case Documentation
 ***
 Customer using search bar Use Case Documentation
 
-![Feature4-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-10-25%20224047.png)
+![Feature4-Use Case Documentation](https://github.com/Roarsan/TeamProject/blob/main/Searching%20shoe.png)
 
 ***
 Customer editing shoe details usecase documentation

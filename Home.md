@@ -88,12 +88,12 @@ Staff editing shoe details usecase documentation
 
 ***
 
-### 5.User Stories
+### 6.User Stories
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-04%20at%2011.38.30.png)
 
 ***
 
-### 6.Extra Designs 
+### 7.Extra Designs 
    
 WireFrame
 

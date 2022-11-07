@@ -87,6 +87,10 @@ Staff editing shoe details usecase documentation
 ![](https://github.com/Roarsan/TeamProject/blob/main/Final%20Class%20Diagram.png)
 
 ***
+![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-07%20135242.png)
+
+***
+![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-07%20135314.png)
 
 ### 6.User Stories
 ![](https://github.com/Roarsan/TeamProject/blob/main/Screenshot%202022-11-04%20at%2011.38.30.png)
